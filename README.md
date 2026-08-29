@@ -50,5 +50,4 @@ La carpeta `evidencia` contiene una imagen de la ejecución del programa con 25 
 
 ## Enlace del repositorio
 
-<https://github.com/jonmarce1lUs/matriz-5x5>
-
+<https://github.com/neycerperez5-bot/matriz-5x5>
